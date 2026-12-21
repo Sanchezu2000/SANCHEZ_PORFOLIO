@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "dist/portfolio-app/browser",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
