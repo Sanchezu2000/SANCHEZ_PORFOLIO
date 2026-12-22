@@ -17,6 +17,15 @@ export const PROFILE: Profile = {
 
 const RAW_PROJECTS = [
         {
+            id: 1,
+            title: "HRCONNECT – Agentic RAG HR Information System",
+            description: "HRCONNECT is a modern Human Resource Information System (HRIS) designed to streamline and automate essential HR processes within an organization. The system provides a centralized platform for managing employee information, leave requests and approvals, attendance, HR records, and other key workforce-related activities.",
+            tags: [ "Next.js", "FastAPI", "LangChain", "SQL Server", "JWT" ],
+            imageUrl: "images/projects/hrconnect.png",
+            gitHubUrl: "https://github.com/Sanchezu2000/HRConnect",
+            liveUrl: "#"
+        },
+        {
             id: 7,
             title: "EIMS – Enterprise Inventory Management System",
             description: "EIMS is an enterprise inventory management system that gives warehouse teams one dashboard for stock levels, inventory valuation, purchasing, receiving, issuance and approvals. It covers master data, purchase requisitions and orders, goods receiving, stock adjustments and counting, barcode generation and scanning, approval workflows, reports and analytics, and audit logs.",
@@ -26,12 +35,12 @@ const RAW_PROJECTS = [
             liveUrl: "#"
         },
         {
-            id: 1,
-            title: "HRCONNECT – Agentic RAG HR Information System",
-            description: "HRCONNECT is a modern Human Resource Information System (HRIS) designed to streamline and automate essential HR processes within an organization. The system provides a centralized platform for managing employee information, leave requests and approvals, attendance, HR records, and other key workforce-related activities.",
-            tags: [ "Next.js", "FastAPI", "LangChain", "SQL Server", "JWT" ],
-            imageUrl: "images/projects/hrconnect.png",
-            gitHubUrl: "https://github.com/Sanchezu2000/HRConnect",
+            id: 5,
+            title: "Ai-Timan",
+            description: "The AI-Timan System is a modern healthcare application designed to streamline the outpatient care process by improving the management of patient information, consultations, and clinical workflows.",
+            tags: [ "PHP", "Laravel", "React" ],
+            imageUrl: "images/projects/ai-timan.png",
+            gitHubUrl: "https://github.com/Sanchezu2000/Ai-Timan",
             liveUrl: "#"
         },
         {
@@ -43,15 +52,6 @@ const RAW_PROJECTS = [
             gitHubUrl: "#",
             liveUrl: "#",
             liveLabel: "Live Site"
-        },
-        {
-            id: 5,
-            title: "Ai-Timan",
-            description: "The AI-Timan System is a modern healthcare application designed to streamline the outpatient care process by improving the management of patient information, consultations, and clinical workflows.",
-            tags: [ "PHP", "Laravel", "React" ],
-            imageUrl: "images/projects/ai-timan.png",
-            gitHubUrl: "https://github.com/Sanchezu2000/Ai-Timan",
-            liveUrl: "#"
         },
         {
             id: 2,
