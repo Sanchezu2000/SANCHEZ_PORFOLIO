@@ -17,6 +17,15 @@ export const PROFILE: Profile = {
 
 const RAW_PROJECTS = [
         {
+            id: 7,
+            title: "EIMS – Enterprise Inventory Management System",
+            description: "EIMS is an enterprise inventory management system that gives warehouse teams one dashboard for stock levels, inventory valuation, purchasing, receiving, issuance and approvals. It covers master data, purchase requisitions and orders, goods receiving, stock adjustments and counting, barcode generation and scanning, approval workflows, reports and analytics, and audit logs.",
+            tags: [ "Inventory Management", "Procurement", "Barcode Scanning", "Approval Workflow", "Analytics" ],
+            imageUrl: "images/projects/eims-inventory.png",
+            gitHubUrl: "#",
+            liveUrl: "#"
+        },
+        {
             id: 1,
             title: "HRCONNECT – Agentic RAG HR Information System",
             description: "HRCONNECT is a modern Human Resource Information System (HRIS) designed to streamline and automate essential HR processes within an organization. The system provides a centralized platform for managing employee information, leave requests and approvals, attendance, HR records, and other key workforce-related activities.",
