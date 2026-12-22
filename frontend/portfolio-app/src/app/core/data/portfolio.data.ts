@@ -35,6 +35,15 @@ const RAW_PROJECTS = [
             liveUrl: "#"
         },
         {
+            id: 8,
+            title: "Innova PMS – Motel & Inn Booking and Property Management System",
+            description: "Innova PMS is a booking and property management system for motels and inns. It handles hourly, overnight, walk-in and advance reservations with a live room status board and reservation calendar, plus check-in and check-out, extensions, billing and cashier shifts with cash and e-wallet payments, housekeeping turnover, rate and policy settings, reports, and a guest booking portal.",
+            tags: [ "Angular", "ASP.NET Core", "SQL Server", "Booking System", "Property Management" ],
+            imageUrl: "images/projects/innova-pms.png",
+            gitHubUrl: "#",
+            liveUrl: "#"
+        },
+        {
             id: 5,
             title: "Ai-Timan",
             description: "The AI-Timan System is a modern healthcare application designed to streamline the outpatient care process by improving the management of patient information, consultations, and clinical workflows.",

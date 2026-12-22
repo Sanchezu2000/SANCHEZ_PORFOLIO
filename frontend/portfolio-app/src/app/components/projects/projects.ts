@@ -3,7 +3,7 @@ import { NgTemplateOutlet } from '@angular/common';
 import { Project } from '../../core/models/portfolio.models';
 import { RevealDirective } from '../../core/directives/reveal.directive';
 
-const FEATURED_COUNT = 3;
+const FEATURED_COUNT = 4;
 
 @Component({
   selector: 'app-projects',

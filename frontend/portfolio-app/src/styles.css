@@ -28,6 +28,7 @@ button{font:inherit}
 .reveal.is-visible{opacity:1;transform:none}
 .project-grid > .reveal:nth-child(2){transition-delay:.08s}
 .project-grid > .reveal:nth-child(3){transition-delay:.16s}
+.project-grid > .reveal:nth-child(4){transition-delay:.24s}
 .skills-grid > .reveal:nth-child(2){transition-delay:.06s}
 .skills-grid > .reveal:nth-child(3){transition-delay:.12s}
 .skills-grid > .reveal:nth-child(4){transition-delay:.18s}
@@ -125,7 +126,7 @@ section{padding:85px 0}
 
 /* PROJECTS */
 .projects{background:#fff}
-.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
 .project{
   border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
   transition:.25s;box-shadow:0 4px 15px rgba(15,23,42,.03)
