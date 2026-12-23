@@ -59,7 +59,7 @@ const RAW_PROJECTS = [
             tags: [ "Finance", "Expense Management", "Accounts Payable", "Accounts Receivable", "Budgeting" ],
             imageUrl: "images/projects/aurum.png",
             gitHubUrl: "#",
-            liveUrl: "#"
+            liveUrl: "demos/aurum/index.html"
         },
         {
             id: 5,
