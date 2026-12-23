@@ -1,6 +1,25 @@
 <nav>
   <div class="container nav-inner">
-    <a href="#home" class="logo">R<span>S.</span></a>
+    <a href="#home" class="logo" aria-label="Raquel Sanchez – home">
+    <svg class="logo-mark" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+      <defs>
+        <linearGradient id="lgn" x1="4" y1="2" x2="38" y2="40" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#8b6cff"/><stop offset=".55" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/>
+        </linearGradient>
+        <linearGradient id="lhn" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <rect width="40" height="40" rx="12" fill="url(#lgn)"/>
+      <rect width="40" height="40" rx="12" fill="url(#lhn)"/>
+      <rect x=".5" y=".5" width="39" height="39" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".28"/>
+      <g fill="none" stroke="#fff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9.5 28.5v-17h5.6a4.7 4.7 0 0 1 0 9.4H9.5M14.6 20.9l5 7.6"/>
+        <path d="M31.4 14.4c-1.1-1.5-2.9-2.4-5-2.4-2.7 0-4.6 1.4-4.6 3.4 0 2 1.7 2.9 5 3.6 3.2.7 4.9 1.7 4.9 3.9 0 2.3-2 3.9-5 3.9-2.2 0-4.2-.9-5.4-2.5"/>
+      </g>
+    </svg>
+    <em class="logo-text"><b>Raquel Sanchez</b><small>Software Engineer</small></em>
+  </a>
     <button class="menu-btn" aria-label="Open menu" (click)="toggleMenu()">☰</button>
     <div class="nav-links" [class.open]="isOpen()">
       <a href="#home" [class.active]="activeSection() === 'home'" (click)="closeMenu()">Home</a>
