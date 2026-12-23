@@ -44,6 +44,15 @@ const RAW_PROJECTS = [
             liveUrl: "#"
         },
         {
+            id: 9,
+            title: "Meridian – Project & Work Management Platform",
+            description: "Meridian is a project and work management platform that gives teams one place to plan and track delivery. It includes a personal home dashboard, task lists and boards, sprints, Gantt charts and roadmaps, timesheets and resource capacity, project intake and templates, approvals, risks and issues, change requests, and budgets.",
+            tags: [ "Project Management", "Task Boards", "Gantt & Roadmap", "Timesheets", "Approvals" ],
+            imageUrl: "images/projects/meridian.png",
+            gitHubUrl: "#",
+            liveUrl: "#"
+        },
+        {
             id: 5,
             title: "Ai-Timan",
             description: "The AI-Timan System is a modern healthcare application designed to streamline the outpatient care process by improving the management of patient information, consultations, and clinical workflows.",
