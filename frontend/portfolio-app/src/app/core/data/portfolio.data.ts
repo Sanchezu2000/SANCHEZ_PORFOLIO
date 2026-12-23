@@ -32,7 +32,7 @@ const RAW_PROJECTS = [
             tags: [ "Inventory Management", "Procurement", "Barcode Scanning", "Approval Workflow", "Analytics" ],
             imageUrl: "images/projects/eims-inventory.png",
             gitHubUrl: "#",
-            liveUrl: "#"
+            liveUrl: "demos/eims/index.html"
         },
         {
             id: 8,
