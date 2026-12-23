@@ -1,0 +1,38 @@
+/* Meridian · utilities (plain script, shared global scope) */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const pad = n => String(n).padStart(2, '0');
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const parseD = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const addD = (s, n) => { const d = parseD(s); d.setDate(d.getDate() + n); return iso(d); };
+const diffD = (a, b) => Math.round((parseD(a) - parseD(b)) / 864e5);
+const TODAY = iso(new Date());
+const dow = s => parseD(s).getDay();
+const weekStart = s => addD(s, -((dow(s) + 6) % 7));
+const isWeekend = s => { const d = dow(s); return d === 0 || d === 6; };
+const fmtD = s => s ? parseD(s).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '—';
+const fmtDY = s => s ? parseD(s).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '—';
+const fmtDow = s => parseD(s).toLocaleDateString('en-US', { weekday: 'short' });
+const money = (n, c = 'USD') => new Intl.NumberFormat('en-US', { style: 'currency', currency: c, maximumFractionDigits: 0 }).format(n || 0);
+const compact = n => new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 }).format(n || 0);
+const num = (n, d = 1) => (Math.round((n || 0) * 10 ** d) / 10 ** d).toLocaleString('en-US');
+const uid = p => p + Math.random().toString(36).slice(2, 8);
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const sum = a => a.reduce((x, y) => x + (+y || 0), 0);
+const uniq = a => [...new Set(a)];
+const groupBy = (a, f) => a.reduce((m, x) => { (m[f(x)] ||= []).push(x); return m; }, {});
+const initials = n => n.split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase();
+const nowISO = () => new Date().toISOString();
+const ago = t => {
+  const s = (Date.now() - new Date(t).getTime()) / 1000;
+  if (s < 60) return 'just now';
+  if (s < 3600) return Math.floor(s / 60) + 'm ago';
+  if (s < 86400) return Math.floor(s / 3600) + 'h ago';
+  if (s < 86400 * 7) return Math.floor(s / 86400) + 'd ago';
+  return fmtD(String(t).slice(0, 10));
+};
+const hashN = s => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
+const mulberry = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const toCSV = (rows) => rows.map(r => r.map(c => { const s = String(c ?? ''); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }).join(',')).join('\n');
+const pct = (a, b) => b ? Math.round(a / b * 100) : 0;

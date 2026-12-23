@@ -41,7 +41,7 @@ const RAW_PROJECTS = [
             tags: [ "Angular", "ASP.NET Core", "SQL Server", "Booking System", "Property Management" ],
             imageUrl: "images/projects/innova-pms.png",
             gitHubUrl: "https://github.com/Sanchezu2000/Innova-PMS-Motel-Inn-Booking-and-Property-Management-System",
-            liveUrl: "#"
+            liveUrl: "demos/innova-pms/index.html"
         },
         {
             id: 9,
@@ -50,7 +50,7 @@ const RAW_PROJECTS = [
             tags: [ "Project Management", "Task Boards", "Gantt & Roadmap", "Timesheets", "Approvals" ],
             imageUrl: "images/projects/meridian.png",
             gitHubUrl: "https://github.com/Sanchezu2000/Meridian-Project-Work-Management-Platform",
-            liveUrl: "#"
+            liveUrl: "demos/meridian/index.html"
         },
         {
             id: 10,
