@@ -23,7 +23,7 @@ const RAW_PROJECTS = [
             tags: [ "Next.js", "FastAPI", "LangChain", "SQL Server", "JWT" ],
             imageUrl: "images/projects/hrconnect.png",
             gitHubUrl: "https://github.com/Sanchezu2000/HRConnect",
-            liveUrl: "#"
+            liveUrl: "demos/hrconnect/"
         },
         {
             id: 7,

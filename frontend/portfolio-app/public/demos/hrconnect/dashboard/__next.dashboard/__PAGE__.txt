@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[47257,["/demos/hrconnect/_next/static/chunks/ff1a16fafef87110.js","/demos/hrconnect/_next/static/chunks/247eb132b7f7b574.js"],"ClientPageRoot"]
+3:I[30257,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/b6921b80eaa8e6dc.js","/demos/hrconnect/_next/static/chunks/7fdbe26fa2c480f8.js","/demos/hrconnect/_next/static/chunks/87fd80457ef65791.js","/demos/hrconnect/_next/static/chunks/450faf85c307a07c.js","/demos/hrconnect/_next/static/chunks/22b75d94070ed02e.js"],"default"]
+6:I[97367,["/demos/hrconnect/_next/static/chunks/ff1a16fafef87110.js","/demos/hrconnect/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"buildId":"rB-XjV3kcIHz7X9-QYFQI","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/demos/hrconnect/_next/static/chunks/b6921b80eaa8e6dc.js","async":true}],["$","script","script-1",{"src":"/demos/hrconnect/_next/static/chunks/7fdbe26fa2c480f8.js","async":true}],["$","script","script-2",{"src":"/demos/hrconnect/_next/static/chunks/87fd80457ef65791.js","async":true}],["$","script","script-3",{"src":"/demos/hrconnect/_next/static/chunks/450faf85c307a07c.js","async":true}],["$","script","script-4",{"src":"/demos/hrconnect/_next/static/chunks/22b75d94070ed02e.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null

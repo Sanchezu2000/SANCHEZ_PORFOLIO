@@ -1,0 +1,12 @@
+1:"$Sreact.fragment"
+2:I[55369,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js"],"default"]
+3:I[48833,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js"],"default"]
+4:I[16379,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js"],"default"]
+5:I[1028,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js"],"default"]
+6:I[51129,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js"],"default"]
+7:I[30256,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js"],"default"]
+8:I[16706,["/demos/hrconnect/_next/static/chunks/34625fb0d44f7d5a.js","/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js"],"default"]
+9:I[97367,["/demos/hrconnect/_next/static/chunks/ff1a16fafef87110.js","/demos/hrconnect/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+0:{"buildId":"rB-XjV3kcIHz7X9-QYFQI","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen bg-gradient-to-br from-slate-50 to-white","children":[["$","$L2",null,{}],["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}]]}],[["$","script","script-0",{"src":"/demos/hrconnect/_next/static/chunks/beadce66936e2b73.js","async":true}],["$","script","script-1",{"src":"/demos/hrconnect/_next/static/chunks/3c6bfcf362d04244.js","async":true}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"loading":null,"isPartial":false}
+b:null
