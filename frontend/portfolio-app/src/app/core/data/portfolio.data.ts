@@ -53,6 +53,15 @@ const RAW_PROJECTS = [
             liveUrl: "#"
         },
         {
+            id: 10,
+            title: "Aurum – Finance & Expense Management System",
+            description: "Aurum is a finance and expense management system that gives teams a clear view of their financial position. It tracks cash balance, receivables, payables and net income on one dashboard, with cash flow and spend-by-category charts. It covers expenses, accounts payable and receivable, recurring items, invoices, payments, budgets, approvals, reports and an audit log.",
+            tags: [ "Finance", "Expense Management", "Accounts Payable", "Accounts Receivable", "Budgeting" ],
+            imageUrl: "images/projects/aurum.png",
+            gitHubUrl: "#",
+            liveUrl: "#"
+        },
+        {
             id: 5,
             title: "Ai-Timan",
             description: "The AI-Timan System is a modern healthcare application designed to streamline the outpatient care process by improving the management of patient information, consultations, and clinical workflows.",
