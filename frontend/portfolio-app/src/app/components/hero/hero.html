@@ -16,24 +16,29 @@
       </div>
     </div>
     <div class="portrait-wrap" appReveal>
-      <div class="portrait" aria-label="Portfolio profile placeholder">
-        <div class="code-bg">function App() {{ '{' }}
-  return (
-    &lt;div&gt;
-      &lt;Header /&gt;
-      &lt;Projects /&gt;
-      &lt;Contact /&gt;
-    &lt;/div&gt;
-  );
-{{ '}' }}
-
-const skills = [
-  "Angular",
-  "C#",
-  ".NET Core",
-  "SQL Server",
-  "Azure"
-];</div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="chip chip-a"><i style="background:#dd0031"></i>Angular</span>
+        <span class="chip chip-b"><i style="background:#512bd4"></i>.NET</span>
+        <span class="chip chip-c"><i style="background:#0078d4"></i>Azure</span>
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span></span><span></span><span></span>
+            <em>engineer.ts</em>
+          </div>
+<pre class="code-window-body"><code><b class="k">const</b> <b class="v">engineer</b> <b class="p">=</b> <b class="p">&#123;</b>
+  <b class="n">name</b><b class="p">:</b> <b class="s">"{{ profile.firstName }} {{ profile.lastName }}"</b><b class="p">,</b>
+  <b class="n">role</b><b class="p">:</b> <b class="s">"{{ profile.title }}"</b><b class="p">,</b>
+  <b class="n">stack</b><b class="p">:</b> <b class="p">[</b>
+    <b class="s">"Angular"</b><b class="p">,</b> <b class="s">"C#"</b><b class="p">,</b> <b class="s">".NET"</b><b class="p">,</b>
+    <b class="s">"SQL Server"</b><b class="p">,</b> <b class="s">"Azure"</b>
+  <b class="p">],</b>
+  <b class="n">certified</b><b class="p">:</b> <b class="p">[</b>
+    <b class="s">"Power BI"</b><b class="p">,</b> <b class="s">"Fabric"</b><b class="p">,</b>
+    <b class="s">"Business Central"</b>
+  <b class="p">],</b>
+  <b class="n">focus</b><b class="p">:</b> <b class="s">"clean, scalable code"</b>
+<b class="p">&#125;;</b></code></pre>
+        </div>
       </div>
     </div>
   </div>

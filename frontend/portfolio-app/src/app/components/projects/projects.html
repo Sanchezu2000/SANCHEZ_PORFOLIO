@@ -68,12 +68,16 @@
           <span class="tag">{{ tag }}</span>
         }
       </div>
-      <div class="project-links">
-        @if (project.gitHubUrl && project.gitHubUrl !== '#') {
-          <a [href]="project.gitHubUrl" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        }
-        <a [href]="project.liveUrl">{{ project.liveLabel }} ↗</a>
-      </div>
+      @if ((project.gitHubUrl && project.gitHubUrl !== '#') || (project.liveUrl && project.liveUrl !== '#')) {
+        <div class="project-links">
+          @if (project.liveUrl && project.liveUrl !== '#') {
+            <a class="link-primary" [href]="project.liveUrl" target="_blank" rel="noopener noreferrer">{{ project.liveLabel }} ↗</a>
+          }
+          @if (project.gitHubUrl && project.gitHubUrl !== '#') {
+            <a [href]="project.gitHubUrl" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          }
+        </div>
+      }
     </div>
   </article>
 </ng-template>
